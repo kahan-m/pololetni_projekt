@@ -53,3 +53,4 @@ vysledek = tk.Label(okno, text="", font=("Arial", 11, "bold"))
 vysledek.pack()
 
 okno.mainloop()
+
